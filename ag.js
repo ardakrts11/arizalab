@@ -63,4 +63,3 @@ async function durumGuncelle(kimlik, durum) {
 async function arizaSil(kimlik) {
   await istekGonder("DELETE", `${AYAR.DUGUM}/${kimlik}`);
 }
-
